@@ -1,0 +1,14 @@
+/* Small additions to the existing journal, keeping the original palette and layout. */
+/* Ledger is paused: keep the existing code/data for legacy backup compatibility. */
+#budget,.nav a[href="#budget"],#mobileNav a[href="#budget"]{display:none!important}
+textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.weather-card{overflow-wrap:anywhere}
+.event-body .tag+.tag{margin-left:6px}
+#storageStatus{margin-bottom:8px}
+@media(max-width:640px){
+  .btn.tiny,.tabs button,.menu,.mobile-nav a{min-height:44px}
+  .brand{white-space:normal}
+  .hero h1{font-size:clamp(30px,10vw,39px)}
+  input,select,textarea{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.day-card{transition:none}}
