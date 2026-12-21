@@ -1,6 +1,7 @@
 /* Small additions to the existing journal, keeping the original palette and layout. */
 /* Ledger is paused: keep the existing code/data for legacy backup compatibility. */
 #budget,.nav a[href="#budget"],#mobileNav a[href="#budget"]{display:none!important}
+.hero-art .landscape{object-position:28% center}
 textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .weather-card{overflow-wrap:anywhere}
 .event-body .tag+.tag{margin-left:6px}
