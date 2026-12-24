@@ -66,6 +66,7 @@ textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outli
 @media(min-width:901px){
   .day-layout{grid-template-columns:minmax(0,1.1625fr) minmax(0,1.3875fr);align-items:start}
   .timeline-panel{padding:18px}
+  .timeline-panel .time{font-size:14px;line-height:1.45}
   .timeline-panel .event{grid-template-columns:64px minmax(0,1fr);gap:8px}
   .timeline-panel .event::before{left:60px}
   .timeline-panel .event-body{padding:12px}
