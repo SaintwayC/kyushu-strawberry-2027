@@ -13,3 +13,67 @@ textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outli
   input,select,textarea{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.day-card{transition:none}}
+.travel-update{border-top:3px solid var(--berry);margin-bottom:24px}
+.travel-update h2{font-size:clamp(24px,5vw,32px)}
+.update-pending{background:var(--cream,#f7f3eb);padding:12px 16px;border-left:3px solid var(--berry);font-size:14px;line-height:1.8}
+.reservation-card{background:#eef2f2;border-radius:12px;padding:18px;margin:14px 0}
+.seat-list{display:grid;grid-template-columns:repeat(4,minmax(0,70px));gap:8px;margin:12px 0}
+.seat-list span{text-align:center;border:1px solid var(--line);border-radius:8px;padding:8px;background:#fffdf8}
+.train-list{list-style:none;padding:0;margin:12px 0}
+.train-list li{padding:12px 0;border-bottom:1px solid var(--line);line-height:2}
+.transport-alternatives{padding:14px 0}
+.travel-update .tag{white-space:normal}
+.research-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:end;margin:16px 0}
+.research-filters label{min-width:0}
+.research-filters select{width:100%;min-height:44px}
+.warning-day{padding:12px 0;border-bottom:1px solid var(--line)}
+.itinerary-kind{display:inline-block;font-size:11px;border-radius:20px;padding:3px 9px;border:1px solid currentColor;line-height:1.5}
+.itinerary-kind.primary{color:#934b53;background:#f8eded}
+.itinerary-kind.secondary{color:#496b53;background:#edf3eb}
+.itinerary-kind.flexible{color:#765b82;background:#f2edf5}
+.itinerary-kind.transport{color:#4e7087;background:#edf3f7}
+.itinerary-kind.lodging,.itinerary-kind.info{color:#66594f;background:#f2eee7}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.time-role{display:block;font:11px/1.6 system-ui,sans-serif;color:var(--muted);margin-top:6px}
+.inline-food,.connection{border-top:1px solid var(--line);padding:12px 0;margin-top:10px}
+.inline-food p,.connection p{font-size:13px;line-height:1.8}
+.food-score{margin:10px 0;color:var(--muted);font-size:13px}
+.food-score b{font-family:Georgia,serif;color:var(--ink);font-size:24px}
+.research-food{border-top:2px solid #b88c8d}
+.shop-card h3{margin-top:12px}.shop-card p{font-size:14px;line-height:1.9}
+.legacy-item{border-left:3px solid var(--berry);padding-left:8px}
+.train-list p{margin:5px 0}.train-list details{font-size:13px}
+.research-filters,.event-body,.train-list li,.shop-card,.food-body{overflow-wrap:anywhere}
+@media(max-width:720px){.research-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.research-food .food-body{padding:18px}.timeline .time{font-size:13px}.travel-update{padding:18px}}
+@media(max-width:380px){.research-filters{grid-template-columns:1fr}}
+.restaurant-card{padding:0;overflow:hidden;border-top:0}
+.restaurant-card .restaurant-photo{height:210px;min-height:210px;background:#e9e0d6;position:relative;overflow:hidden}
+.restaurant-card .restaurant-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.restaurant-card .food-body{padding:22px}
+.restaurant-card .food-body h3{margin-top:0}
+.restaurant-card .details{gap:12px;margin:15px 0}
+.restaurant-card .actions{margin-top:18px}
+.restaurant-card .missing-photo{display:grid;place-items:center;color:var(--muted)}
+.rail-route{font-size:17px;line-height:1.8;margin:0;color:var(--ink)}
+.rail-service{font-size:14px;color:var(--muted)}
+.train-list li .actions{margin-top:10px}
+.reservation-card{line-height:1.8}
+.event-subtitle{font-size:14px;color:var(--muted);margin:4px 0 14px;line-height:1.8}
+.day-layout>.aside{display:flex;flex-direction:column;min-width:0;gap:20px}
+.day-layout>.aside .day-transport{margin-bottom:0}
+.day-layout>.aside .mapframe{height:clamp(320px,30vw,440px)}
+.timeline-panel .event-body{min-width:0}
+@media(min-width:901px){
+  .day-layout{grid-template-columns:minmax(0,1.1625fr) minmax(0,1.3875fr);align-items:start}
+  .timeline-panel{padding:18px}
+  .timeline-panel .event{grid-template-columns:64px minmax(0,1fr);gap:8px}
+  .timeline-panel .event::before{left:60px}
+  .timeline-panel .event-body{padding:12px}
+}
+@media(max-width:640px){.day-layout>.aside .mapframe{height:300px}}
+@media(max-width:720px){.restaurant-card .restaurant-photo{height:190px;min-height:190px}.restaurant-card .food-body{padding:18px}.rail-route{font-size:16px}}
+.footer>div{flex:1 1 300px;min-width:0}
+.footer small{padding-left:42px;overflow-wrap:anywhere}
+.topbar .strawberry-icon{display:block;width:24px;height:24px;object-fit:contain;color:#fff}
+.hero-art a.mascot{display:block;overflow:hidden}
+.hero-art a.mascot img{display:block;width:100%;height:100%;object-fit:cover}
